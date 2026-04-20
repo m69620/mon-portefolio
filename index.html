@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maé GARDETTE – Portfolio BTS SIO SISR</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/stars.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="starfield"></canvas>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span class="logo-text">MG</span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html" class="active" data-fr="Accueil" data-en="Home">Accueil</a></li>
+    <li><a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a></li>
+    <li><a href="competences.html" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+    <li><a href="patrimoine.html" data-fr="Patrimoine" data-en="Heritage">Patrimoine</a></li>
+    <li><a href="veille.html" data-fr="Veille" data-en="Watch">Veille</a></li>
+    <li><a href="cv.html" data-fr="CV" data-en="Resume">CV</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="lang-btn" id="langToggle">EN</button>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<main class="hero-page">
+  <div class="hero-content">
+
+    <div class="hero-tag" data-fr="BTS SIO · Option SISR" data-en="BTS SIO · SISR Option">BTS SIO · Option SISR</div>
+
+    <h1 class="hero-name">
+      Maé<br><span class="accent">GARDETTE</span>
+    </h1>
+
+    <p class="hero-tagline" data-fr="Futur expert en cybersécurité" data-en="Future cybersecurity expert">
+      Futur expert en cybersécurité
+    </p>
+
+    <p class="hero-sub" data-fr="Passionné par les réseaux, les systèmes et la sécurité informatique" data-en="Passionate about networks, systems and IT security">
+      Passionné par les réseaux, les systèmes et la sécurité informatique
+    </p>
+
+    <div class="hero-cta">
+      <a href="projets.html" class="btn-primary" data-fr="Voir mes projets" data-en="View my projects">Voir mes projets</a>
+      <a href="cv.html" class="btn-outline" data-fr="Télécharger mon CV" data-en="Download my resume">Télécharger mon CV</a>
+    </div>
+
+  </div>
+
+  <div class="hero-visual">
+    <div class="orbit-ring ring-1"></div>
+    <div class="orbit-ring ring-2"></div>
+    <div class="orbit-ring ring-3"></div>
+    <div class="planet"></div>
+  </div>
+</main>
+
+<!-- SECTION BTS -->
+<section class="bts-section">
+  <div class="bts-container">
+
+    <h2 class="bts-title" data-fr="BTS SIO – Option SISR" data-en="BTS SIO – SISR Option">BTS SIO – Option SISR</h2>
+
+    <p class="bts-text" data-fr="Le BTS SIO option SISR (Solutions d'Infrastructure, Systèmes et Réseaux) forme des professionnels capables de gérer, sécuriser et maintenir des infrastructures informatiques." data-en="The BTS SIO SISR option (Infrastructure Solutions, Systems and Networks) trains professionals capable of managing, securing and maintaining IT infrastructures.">
+      Le BTS SIO option SISR (Solutions d'Infrastructure, Systèmes et Réseaux) forme des professionnels capables de gérer, sécuriser et maintenir des infrastructures informatiques.
+    </p>
+
+    <div class="bts-grid">
+
+      <div class="bts-card">
+        <div class="bts-icon">🖥️</div>
+        <h3 data-fr="Infrastructure" data-en="Infrastructure">Infrastructure</h3>
+        <p data-fr="Installation, configuration et administration de serveurs (Linux / Windows)." data-en="Installation, configuration and administration of servers (Linux / Windows).">
+          Installation, configuration et administration de serveurs (Linux / Windows).
+        </p>
+      </div>
+
+      <div class="bts-card">
+        <div class="bts-icon">🌐</div>
+        <h3 data-fr="Réseaux" data-en="Networks">Réseaux</h3>
+        <p data-fr="Configuration de réseaux (VLAN, routage, ACL) et gestion des équipements." data-en="Network configuration (VLAN, routing, ACL) and equipment management.">
+          Configuration de réseaux (VLAN, routage, ACL) et gestion des équipements.
+        </p>
+      </div>
+
+      <div class="bts-card">
+        <div class="bts-icon">🔐</div>
+        <h3 data-fr="Sécurité" data-en="Security">Sécurité</h3>
+        <p data-fr="Mise en place de solutions de sécurisation des systèmes et des réseaux." data-en="Implementation of system and network security solutions.">
+          Mise en place de solutions de sécurisation des systèmes et des réseaux.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- QUICK NAV -->
+<section class="quick-nav">
+  <a href="projets.html" class="qn-card">
+    <div class="qn-icon">⚡</div>
+    <span class="qn-label" data-fr="Projets" data-en="Projects">Projets</span>
+  </a>
+
+  <a href="competences.html" class="qn-card">
+    <div class="qn-icon">🧠</div>
+    <span class="qn-label" data-fr="Compétences" data-en="Skills">Compétences</span>
+  </a>
+
+  <a href="patrimoine.html" class="qn-card">
+    <div class="qn-icon">🖥️</div>
+    <span class="qn-label" data-fr="Patrimoine" data-en="Heritage">Patrimoine</span>
+  </a>
+
+  <a href="veille.html" class="qn-card">
+    <div class="qn-icon">🔎</div>
+    <span class="qn-label" data-fr="Veille" data-en="Watch">Veille</span>
+  </a>
+</section>
+
+<footer>
+  <p data-fr="© 2025 Maé GARDETTE – BTS SIO SISR" data-en="© 2025 Maé GARDETTE – BTS SIO SISR">© 2025 Maé GARDETTE – BTS SIO SISR</p>
+</footer>
+
+<script src="js/stars.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/nav.js"></script>
+
+</body>
+</html>

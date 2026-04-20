@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets – Maé GARDETTE</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/stars.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <nav id="navbar">
+    <div class="nav-logo"><span class="logo-text">MG</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+      <li><a href="projets.html" class="active" data-fr="Projets" data-en="Projects">Projets</a></li>
+      <li><a href="competences.html" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+      <li><a href="patrimoine.html" data-fr="Patrimoine" data-en="Heritage">Patrimoine</a></li>
+      <li><a href="veille.html" data-fr="Veille" data-en="Watch">Veille</a></li>
+      <li><a href="cv.html" data-fr="CV" data-en="Resume">CV</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn" id="langToggle">EN</button>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <h1 class="page-title" data-fr="Mes Projets" data-en="My Projects">Mes Projets</h1>
+      <p class="page-subtitle" data-fr="Projets personnels et scolaires réalisés dans le cadre du BTS SIO SISR" data-en="Personal and academic projects completed as part of the BTS SIO SISR">
+        Projets personnels et scolaires réalisés dans le cadre du BTS SIO SISR
+      </p>
+    </div>
+
+    <section class="projects-section">
+      <h2 class="section-heading" data-fr="🔹 Projets Personnels" data-en="🔹 Personal Projects">🔹 Projets Personnels</h2>
+
+      <!-- Projet 1 -->
+      <div class="project-card" data-index="01">
+        <div class="project-meta">
+          <span class="project-number">01</span>
+          <span class="project-category" data-fr="Personnel" data-en="Personal">Personnel</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title" data-fr="Hébergement d'un Site Web" data-en="Web Hosting Project">Hébergement d'un Site Web</h3>
+          <p class="project-desc" data-fr="Mise en place d'un site de consommation pour un lycée. Déploiement d'une stack complète incluant serveur web, base de données et interface dynamique." data-en="Setup of a consumption website for a high school. Deployment of a complete stack including web server, database and dynamic interface.">
+            Mise en place d'un site de consommation pour un lycée. Déploiement d'une stack complète incluant serveur web, base de données et interface dynamique.
+          </p>
+          <div class="project-screenshot">
+            <div class="screenshot-placeholder">
+              <img src="assets/screen1.png" alt="Screenshot du projet">
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tag">Apache</span>
+            <span class="tag">MariaDB</span>
+            <span class="tag">PHP</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projet 2 -->
+      <div class="project-card" data-index="02">
+        <div class="project-meta">
+          <span class="project-number">02</span>
+          <span class="project-category" data-fr="Personnel" data-en="Personal">Personnel</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title" data-fr="Simulation d'un Réseau d'Entreprise" data-en="Enterprise Network Simulation">Simulation d'un Réseau d'Entreprise</h3>
+          <p class="project-desc" data-fr="Simulation d'une infrastructure réseau d'entreprise sécurisée avec segmentation par VLAN, contrôle d'accès par ACL et routage inter-VLAN." data-en="Simulation of a secure enterprise network infrastructure with VLAN segmentation, ACL access control and inter-VLAN routing.">
+            Simulation d'une infrastructure réseau d'entreprise sécurisée avec segmentation par VLAN, contrôle d'accès par ACL et routage inter-VLAN.
+          </p>
+          <div class="project-screenshot">
+            <div class="screenshot-placeholder">
+              <img src="assets/screen2.png" alt="Screenshot du projet">
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tag">VLAN</span>
+            <span class="tag">ACL</span>
+            <span class="tag">Routage inter-VLAN</span>
+            <span class="tag">Cisco Packet Tracer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <h2 class="section-heading" data-fr="🔹 Projets Scolaires" data-en="🔹 Academic Projects">🔹 Projets Scolaires</h2>
+
+      <!-- Projet 3 -->
+      <div class="project-card" data-index="03">
+        <div class="project-meta">
+          <span class="project-number">03</span>
+          <span class="project-category" data-fr="Scolaire" data-en="Academic">Scolaire</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title" data-fr="Infrastructure de Déploiement" data-en="Deployment Infrastructure">Infrastructure de Déploiement</h3>
+          <p class="project-desc" data-fr="Automatisation du déploiement de postes informatiques à l'aide de MDT (Microsoft Deployment Toolkit) et WDS (Windows Deployment Services)." data-en="Automation of IT workstation deployment using MDT (Microsoft Deployment Toolkit) and WDS (Windows Deployment Services).">
+            Automatisation du déploiement de postes informatiques à l'aide de MDT (Microsoft Deployment Toolkit) et WDS (Windows Deployment Services).
+          </p>
+          <div class="project-screenshot">
+            <div class="screenshot-placeholder">
+              <img src="assets/screen4.webp" alt="Screenshot du projet">
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tag">MDT</span>
+            <span class="tag">WDS</span>
+            <span class="tag">Windows Server</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projet 4 -->
+      <div class="project-card" data-index="04">
+        <div class="project-meta">
+          <span class="project-number">04</span>
+          <span class="project-category" data-fr="Scolaire" data-en="Academic">Scolaire</span>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title" data-fr="Supervision Réseau" data-en="Network Supervision">Supervision Réseau</h3>
+          <p class="project-desc" data-fr="Mise en place d'une solution de supervision réseau avec Centreon pour surveiller les équipements, générer des alertes et assurer la continuité de service." data-en="Implementation of a network supervision solution with Centreon to monitor equipment, generate alerts and ensure service continuity.">
+            Mise en place d'une solution de supervision réseau avec Centreon pour surveiller les équipements, générer des alertes et assurer la continuité de service.
+          </p>
+          <div class="project-screenshot">
+            <div class="screenshot-placeholder">
+              <img src="assets/screen3.webp" alt="Screenshot du projet">
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tag">Centreon</span>
+            <span class="tag">SNMP</span>
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-fr="© 2025 Maé GARDETTE – BTS SIO SISR" data-en="© 2025 Maé GARDETTE – BTS SIO SISR">© 2025 Maé GARDETTE – BTS SIO SISR</p>
+  </footer>
+
+  <script src="js/stars.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>

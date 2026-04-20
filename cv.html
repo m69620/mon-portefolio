@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV – Maé GARDETTE</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/stars.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Styles pour l'aperçu du CV - TRÈS GRAND */
+    .page-main {
+      max-width: 1400px !important;
+      padding: calc(var(--nav-h) + 2rem) 2rem 2rem !important;
+    }
+    
+    .page-header {
+      margin-bottom: 1.5rem;
+    }
+    
+    .page-title {
+      font-size: 2rem;
+    }
+    
+    .page-subtitle {
+      font-size: 0.9rem;
+    }
+    
+    .cv-preview-pdf {
+      margin: 0 0 1rem 0;
+      background: rgba(0,0,0,0.2);
+      border-radius: 12px;
+      padding: 0;
+      border: none;
+    }
+    
+    .cv-preview-pdf iframe {
+      width: 100%;
+      height: calc(100vh - 160px);
+      min-height: 800px;
+      border: none;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 0 30px rgba(0,0,0,0.3);
+    }
+    
+    .cv-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin: 1rem 0;
+      flex-wrap: wrap;
+      position: sticky;
+      bottom: 10px;
+      background: rgba(4,5,15,0.8);
+      backdrop-filter: blur(10px);
+      padding: 0.8rem;
+      border-radius: 50px;
+      z-index: 10;
+    }
+    
+    .btn-primary, .btn-secondary {
+      padding: 0.7rem 1.8rem;
+      font-size: 0.7rem;
+    }
+    
+    .btn-secondary {
+      display: inline-block;
+      text-decoration: none;
+      font-family: var(--font-head);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      background: rgba(79,143,255,0.15);
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    
+    .btn-secondary:hover {
+      background: rgba(0,212,255,0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 0 20px rgba(0,212,255,0.3);
+    }
+    
+    .btn-fullscreen {
+      background: linear-gradient(135deg, var(--purple), var(--violet));
+      border: none;
+      color: white;
+    }
+    
+    .btn-fullscreen:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(162,89,255,0.6);
+    }
+    
+    /* Mode plein écran */
+    .fullscreen-pdf {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1000;
+      background: #000;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    .fullscreen-pdf iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    
+    .fullscreen-pdf .close-fullscreen {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: rgba(0,0,0,0.7);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      font-size: 16px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+      z-index: 1001;
+      font-family: var(--font-head);
+      font-weight: bold;
+    }
+    
+    .fullscreen-pdf .close-fullscreen:hover {
+      background: rgba(255,0,0,0.6);
+    }
+    
+    /* Supprimer les cartes d'info pour plus d'espace */
+    .cv-highlights {
+      display: none;
+    }
+    
+    .cv-note {
+      text-align: center;
+      margin-top: 1rem;
+      font-size: 0.7rem;
+      opacity: 0.6;
+    }
+    
+    footer {
+      margin-top: 0.5rem;
+      padding: 0.8rem;
+    }
+    
+    @media (max-width: 768px) {
+      .page-main {
+        padding: calc(var(--nav-h) + 1rem) 1rem 1rem !important;
+      }
+      
+      .cv-preview-pdf iframe {
+        height: calc(100vh - 120px);
+        min-height: 600px;
+      }
+      
+      .cv-actions {
+        gap: 0.8rem;
+        padding: 0.5rem;
+      }
+      
+      .btn-primary, .btn-secondary {
+        padding: 0.5rem 1rem;
+        font-size: 0.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <nav id="navbar">
+    <div class="nav-logo"><span class="logo-text">MG</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+      <li><a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a></li>
+      <li><a href="competences.html" data-fr="Compétences" data-en="Skills">Compétences</a></li>
+      <li><a href="patrimoine.html" data-fr="Patrimoine" data-en="Heritage">Patrimoine</a></li>
+      <li><a href="veille.html" data-fr="Veille" data-en="Watch">Veille</a></li>
+      <li><a href="cv.html" class="active" data-fr="CV" data-en="Resume">CV</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn" id="langToggle">EN</button>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <h1 class="page-title" data-fr="CV" data-en="Resume">CV</h1>
+      <p class="page-subtitle" data-fr="Maé GARDETTE - BTS SIO SISR" data-en="Maé GARDETTE - BTS SIO SISR">
+        Maé GARDETTE - BTS SIO SISR
+      </p>
+    </div>
+
+    <div class="cv-container">
+      <!-- Aperçu du CV en PDF - PLEIN ÉCRAN DE LA PAGE -->
+      <div class="cv-preview-pdf">
+        <iframe id="cvIframe" src="assets/cv-mae-gardette.pdf" type="application/pdf">
+          Votre navigateur ne supporte pas l'affichage des PDF. 
+          <a href="assets/cv-mae-gardette.pdf">Téléchargez le CV ici</a>
+        </iframe>
+      </div>
+      
+      <!-- Boutons d'action flottants -->
+      <div class="cv-actions">
+        <a href="assets/cv-mae-gardette.pdf" download class="btn-primary" data-fr="⬇ Télécharger" data-en="⬇ Download">
+          ⬇ Télécharger
+        </a>
+        <a href="assets/cv-mae-gardette.pdf" target="_blank" class="btn-secondary" data-fr="📄 Nouvel onglet" data-en="📄 New tab">
+          📄 Nouvel onglet
+        </a>
+        <button onclick="openFullscreen()" class="btn-secondary btn-fullscreen" data-fr="🖥️ Plein écran" data-en="🖥️ Fullscreen">
+          🖥️ Plein écran
+        </button>
+      </div>
+      
+      <p class="cv-note" data-fr="* Fichier PDF : assets/cv-mae-gardette.pdf" data-en="* PDF file: assets/cv-mae-gardette.pdf">
+        * Fichier PDF : assets/cv-mae-gardette.pdf
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p data-fr="© 2025 Maé GARDETTE – BTS SIO SISR" data-en="© 2025 Maé GARDETTE – BTS SIO SISR">© 2025 Maé GARDETTE – BTS SIO SISR</p>
+  </footer>
+
+  <script>
+    // Fonction pour le mode plein écran
+    function openFullscreen() {
+      const fullscreenDiv = document.createElement('div');
+      fullscreenDiv.className = 'fullscreen-pdf';
+      fullscreenDiv.innerHTML = `
+        <button class="close-fullscreen" onclick="this.parentElement.remove(); document.body.style.overflow = '';">✕ Fermer</button>
+        <iframe src="assets/cv-mae-gardette.pdf" type="application/pdf"></iframe>
+      `;
+      document.body.appendChild(fullscreenDiv);
+      
+      // Empêcher le scroll du body
+      document.body.style.overflow = 'hidden';
+      
+      // Fermer avec la touche Echap
+      const closeHandler = (e) => {
+        if (e.key === 'Escape') {
+          if (document.body.contains(fullscreenDiv)) {
+            fullscreenDiv.remove();
+            document.body.style.overflow = '';
+          }
+          document.removeEventListener('keydown', closeHandler);
+        }
+      };
+      document.addEventListener('keydown', closeHandler);
+    }
+  </script>
+  <script src="js/stars.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+</html>
